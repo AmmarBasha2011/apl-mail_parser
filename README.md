@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة mail_parser للغة APL
 
 مكتبة mailparser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mailparser`.
